@@ -1,7 +1,7 @@
 # 𝓗 𝑖𝑖 𝑝𝑒𝑜𝑝𝑙𝑒🫂
 
 <p align="center">
-  <img src="dc9aea23fafae7462df644b2068660d9.jpg" width=
+  <img src="RWAAAAAEERE_20261218231018.png" width=500
   <P>
 
     
@@ -23,7 +23,7 @@ HII DEAR! I'm D00vlex, but call me D00VY!
 ꒰ 💭 ꒱ If you want to interact with me, send a whisper!
 
 
-⁠꒰ 🇺🇸/🇷🇺 ꒱ I understand English and Russian.
+🇺🇸/🇷🇺 I understand English and Russian.
 
 
 🐾
@@ -33,9 +33,9 @@ HII DEAR! I'm D00vlex, but call me D00VY!
     🐾
 
 
-EPICC AAAWHWHDHD
+AAAWHWHDHD
 
-# 𝑺E𝒆 𝒎Y 𝒔𝒕𝒓𝒂W 𝒑𝒂G𝒆 𝒑LLs𝒔.ᐟ ౨ৎ
+# Sign straw ౨ৎ
 
 
       — IDK now —  
