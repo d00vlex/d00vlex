@@ -10,7 +10,8 @@
   <p align="center">
   <img src="REDESIGN_20261229121554.png" width=500
   <P>
-    
+
+ My alastor redesign! inspired by sugar sprinkles from LPS :33
 
   𓏲੭ ʜɪɪ
 
