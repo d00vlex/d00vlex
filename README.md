@@ -5,7 +5,7 @@
 <p align="center">
   <img src="RWAAAAAEERE_20261218231018.png" width=500
   <P>
-
+ art Collab with @itsmebeepwoody
 
   <p align="center">
   <img src="REDESIGN_20261229121554.png" width=500
