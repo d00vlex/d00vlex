@@ -1,10 +1,15 @@
 # 𝓗𝑖𝑖 🫂
 
+# MY ARTS WIP 
+
 <p align="center">
   <img src="RWAAAAAEERE_20261218231018.png" width=500
   <P>
 
-    
+
+  <p align="center">
+  <img src="REDESIGN_20261229121554.png" width=500
+  <P>
     
 
   𓏲੭ ʜɪɪ
