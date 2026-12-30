@@ -1,7 +1,7 @@
 # ˃ 𖥦 ˂
 
 <p align="center">
-  <img src="OcxCanon𐔌🌹𐦯_20261229183049.png" width=500
+  <img src="77gorek_20261230112225.png" width=500
   <P>
  
 
