@@ -31,8 +31,10 @@
 
 
 <p align="center">
-  <img src="https://github.com" alt="flower" width="400" />
+ <img src="https://github.com/user-attachments/assets/ec4e041d-b458-448c-acca-a63ea203f26d" alt="flower" width="400" />
 </p>
+
+
 
 🐾
   🐾 
@@ -49,6 +51,9 @@
 
       — IDK now —  
 
+<p align="center">
+  <img src="b4575cd9c25c5e12f39ac4e19b349650.gif" width="400" />
+</p>
 
 <p align="center">
   <img src="ocxcanon_sillydoodle.png" width=200
