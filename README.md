@@ -30,7 +30,7 @@
 🇺🇸/🇷🇺 I understand English and ʀᴜssɪᴀɴ
 
 <p align="center">
-  <img src="./assets/"b4575cd9c25c5e12f39ac4e19b349650.gif" alt="Open flower" width="600" />
+  <img src="./assets/"b4575cd9c25c5e12f39ac4e19b349650." alt="flower" width="600" />
 </p>
 
 
