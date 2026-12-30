@@ -1,4 +1,11 @@
 # ˃ 𖥦 ˂
+# art of my week :3
+
+<p align="center">
+  <img src="319 oc and me_20261230170211.png" width=500
+  <P>
+
+
 
 <p align="center">
   <img src="ornament.png" width=500
