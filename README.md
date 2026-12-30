@@ -31,7 +31,7 @@
 
 
 <p align="center">
- <img src="https://github.com/user-attachments/assets/ec4e041d-b458-448c-acca-a63ea203f26d" alt="flower" width="400" />
+ <img src="https://github.com/user-attachments/assets/ec4e041d-b458-448c-acca-a63ea203f26d" alt="flower" width="200" />
 </p>
 
 
