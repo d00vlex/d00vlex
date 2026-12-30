@@ -5,8 +5,9 @@
   <P>
  
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7E4B7&width=435&lines=%F0%93%8A%86%E0%BE%80%E0%BD%B2%E2%9D%A4%EF%B8%8E%F0%93%8A%87%E0%BE%80%E0%BD%B2+just+a+artist+fictkin+%F0%93%8D%AF%F0%93%82%83%F0%93%8F%A7%E2%99%A1)](https://git.io/typing-svg)
 
-  𓏲੭ ʜɪɪ
+ 𓏲੭ ʜɪɪ
 
  𓍯𓂃𓏧♡ ᴄᴀʟʟ ᴍᴇ ᴅ00ᴠʏ! ɪ'ᴍ sʜʏ ᴛᴀʟᴋɪɴɢ, 
  ɪ ᴅᴏɴ'ᴛ ɢᴇᴛ ᴀʟᴏɴɢ ᴡᴇʟʟ ᴡɪᴛʜ ᴍᴀɴʏ ᴘᴏɴɪᴇs://
@@ -21,9 +22,6 @@
 
 
 𝑰'𝒎 𝒂 𝑯𝒂𝒛𝒃𝒊𝒏 𝒉𝒐𝒕𝒆𝒍 / 𝑯𝒆𝒍𝒍𝒖𝒗𝒂 𝑩𝒐𝒔𝒔 𝒇𝒂𝒏!
-
-
-        — offtab / afk —
 
 ꒰ 💭 ꒱ .
      ɪ ᴄᴀɴ'ᴛ ʀᴇᴀʟʟʏ sᴛᴀʀᴛ ᴀ ᴄᴏɴᴠᴇʀsᴀᴛɪᴏɴ ᴇɪᴛʜᴇʀ! 
