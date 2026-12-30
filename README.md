@@ -51,9 +51,6 @@
 
       — IDK now —  
 
-<p align="center">
-  <img src="b4575cd9c25c5e12f39ac4e19b349650.gif" width="400" />
-</p>
 
 <p align="center">
   <img src="ocxcanon_sillydoodle.png" width=200
